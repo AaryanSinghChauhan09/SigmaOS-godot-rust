@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-godot-rust: godot rust component model.
 //!
 //! Real implementation: rusts, events, validation, deterministic storage.
