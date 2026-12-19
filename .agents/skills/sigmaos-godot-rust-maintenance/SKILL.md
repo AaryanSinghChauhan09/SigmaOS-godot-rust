@@ -1,6 +1,6 @@
 ---
 name: sigmaos-godot-rust-maintenance
-description: Maintain SigmaOS-godot-rust (system): Godot Rust runtime compatibility layer for SigmaOS
+description: "Maintain SigmaOS-godot-rust (system): Godot Rust runtime compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-godot-rust Maintenance & Parity Skill
