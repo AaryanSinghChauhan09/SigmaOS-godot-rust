@@ -7,7 +7,7 @@ description = "Godot Rust runtime compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-godot-rust"]
 depends_on = []
 
 [maturity]
