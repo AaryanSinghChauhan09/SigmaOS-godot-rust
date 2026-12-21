@@ -4,7 +4,7 @@ Godot Rust runtime compatibility layer for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-godot-rust`
 - **Maturity:** Implemented
 - **Language:** rust
 
