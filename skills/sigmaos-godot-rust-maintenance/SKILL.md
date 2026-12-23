@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-godot-rust` code, tests, manifests, o
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-godot-rust" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
