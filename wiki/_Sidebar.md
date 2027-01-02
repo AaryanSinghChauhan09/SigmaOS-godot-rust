@@ -1,6 +1,7 @@
 ## SigmaOS-godot-rust
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-godot-rust — Development Plan
 - [godot-rust_Wiki](godot-rust_Wiki.md) — SigmaOS-godot-rust Component Wiki
 
 ## Fleet
