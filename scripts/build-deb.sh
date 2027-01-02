@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-godot-rust"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_godot_rust" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-godot-rust" \
         "${STAGE}/usr/bin/sigmaos-godot-rust"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-godot-rust/copyright"
